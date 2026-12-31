@@ -130,7 +130,16 @@ $("form").oninput=maj;
 if(CONFIG.temoignages.length){CONFIG.temoignages.forEach(t=>{const d=document.createElement("div");d.className="carte";const a=document.createElement("p"),n=document.createElement("strong");a.textContent=t.avis;n.textContent=t.nom;d.append(a,n);$("avis").appendChild(d);});}
 else $("avis").innerHTML='<div class="carte"><h3>Soyez les premiers</h3><p>Vous avez goûté notre farine ? Envoyez-nous votre avis sur WhatsApp.</p></div>';
 choisir(0);maj();
-if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("apparait");o.unobserve(e.target);}}),{threshold:.08});document.querySelectorAll("main h2,.grille .carte,blockquote").forEach(e=>o.observe(e));}
+if("IntersectionObserver" in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("apparait");o.unobserve(e.target);}}),{threshold:.08});document.querySelectorAll("main h2,.grille .carte,blockquote").forEach(e=>o.observe(e))
 </script>
+<section style="background:white; border-radius:15px; padding:15px; text-align:center; margin:15px;">
+<img src="Partager stream3139744308174383252.jpeg" style="width:100%; border-radius:12px;">
+<h3>Farine de Maïs</h3>
+<p>500 g = 250 FCFA<br>
+1 kg = 500 FCFA<br>
+2,5 kg = 1 250 FCFA<br>
+5 kg = 2 500 FCFA</p>
+<a href="https://wa.me/22873241505?text=Bonjour, je veux commander Farine de Maïs" style="background:#25D366; color:white; padding:10px 20px; border-radius:20px; text-decoration:none; display:inline-block;">Commander sur WhatsApp</a>
+</section>
 </body>
 </html>
